@@ -1,0 +1,43 @@
+﻿@model Message
+@{
+    ViewData["Title"] = "Message Detail";
+    Layout = "~/Views/Layout/Index.cshtml";
+}
+
+<input type="hidden" asp-for="MessageId" />
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow border-0">
+                <div class="card-header bg-primary text-white text-center py-3">
+                    <h3 class="mb-0">Mesaj Detayları</h3>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="me-4">
+                            <i class="bi bi-person-circle" style="font-size: 2.5rem; color: #007bff;"></i>
+                        </div>
+                        <div style="padding-left: 1rem;">
+                            <h5 class="mb-1">@Model.NameSurname</h5>
+                            <p class="mb-0 text-muted">Email: @Model.Email</p>
+                        </div>
+                    </div>
+                    <hr />
+                    <div>
+                        <p class="text-muted mb-2"><i class="bi bi-calendar"></i> Tarih: @Model.SendDate</p>
+                        <div class="p-3 bg-light border rounded">
+                            <p class="mb-0">@Model.MessageDetail</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer text-center">
+                    <a href="/Message/Inbox/" class="btn btn-outline-primary">Geri Dön</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap Icons (optional, can be removed if not using icons) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">

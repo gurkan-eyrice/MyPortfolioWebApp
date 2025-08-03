@@ -1,0 +1,47 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# ASP.NET
+*.dbmdl
+*.dbmdl-journal
+
+# Logs
+*.log
+
+# Secrets
+secrets.json
+
+# EF Core tools
+Migrations/
+
+# Configuration files (you can keep if needed)
+appsettings.json
+appsettings.Development.json
+
+# Publish output
+wwwroot/dist/
+publish/
+*.Publish.xml
+*.pubxml
+
+# Others
+node_modules/
